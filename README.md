@@ -1,1 +1,0 @@
-# amizok-app
